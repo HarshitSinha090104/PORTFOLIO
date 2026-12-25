@@ -1,0 +1,35 @@
+Harshit Sinha | Portfolio
+
+Open on Windows
+Extract the ZIP first. Open the portfolio folder and double-click index.html.
+Everything runs in the browser. No Node.js, database, or build command is required.
+
+Edit in VS Code
+Choose File > Open Folder and select portfolio.
+  index.html                  Text, projects, skills, CGPA and links
+  style.css                   Colours, typography and responsive layout
+  site.js                     Mobile menu and project logos
+  sky.png                     Homepage artwork
+  Harshit-Sinha-Resume.pdf    Resume download
+
+Keep these files together. To replace your resume, use the same filename.
+Save your changes and refresh the browser. Use Shift+Alt+F in VS Code
+to format the HTML, CSS or JavaScript for easier editing.
+
+Optional local server
+If Python is installed, open a terminal inside portfolio and run
+  py -m http.server 8000 --bind 127.0.0.1
+Visit http://127.0.0.1:8000/ and press Ctrl+C in the terminal to stop.
+
+Publish a separate public site
+Review your contact links and resume first. Visitors can read your email
+and download the PDF. Your private ChatGPT site stays unchanged.
+
+1. Sign in to Netlify and open https://app.netlify.com/drop
+2. Drag the portfolio folder containing index.html onto the drop zone.
+3. Open the resulting URL in a private browser window. Check the project
+   descriptions, profile links and resume download before sharing it.
+4. For updates, open the same project in Netlify, go to Deploys, and
+   drop the revised portfolio folder into the manual deploy area.
+
+Guide: https://docs.netlify.com/start/quickstarts/netlify-drop-quickstart/
